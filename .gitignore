@@ -1,0 +1,10 @@
+# Compilation .NET
+bin/
+obj/
+publish/
+*.user
+.vs/
+
+# Installateur : application publiée et installateurs générés (publiés à part, en « release »)
+installer/app/
+installer/Output/
