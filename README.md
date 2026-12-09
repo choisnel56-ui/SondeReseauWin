@@ -54,3 +54,7 @@ L'installateur se construit ensuite avec [Inno Setup](https://jrsoftware.org/isi
 - C# / WPF, .NET 10
 - [SharpPcap](https://github.com/dotpcap/sharppcap) + Npcap pour la capture
 - Décodeur maison : Ethernet, IPv4/IPv6, TCP/UDP, DNS, TLS (SNI)
+
+## Licence
+
+Distribué sous licence [MIT](LICENSE) : vous pouvez utiliser, copier, modifier et redistribuer ce code librement, à condition de conserver la mention de copyright et le texte de la licence. Le logiciel est fourni « tel quel », sans garantie.
