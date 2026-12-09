@@ -1,9 +1,9 @@
-; Installateur de Sonde Réseau (Inno Setup 6)
+﻿; Installateur de Sonde Réseau (Inno Setup 6)
 ; Compiler :  "%LOCALAPPDATA%\Programs\Inno Setup 6\ISCC.exe" SondeReseau.iss
 ; Prérequis :  dotnet publish ..\SondeReseau.csproj -c Release -r win-x64 --self-contained true -o app
 
 #define AppName "Sonde Réseau"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0.1"
 #define AppExe "SondeReseau.exe"
 
 [Setup]
@@ -36,6 +36,8 @@ Name: "fr"; MessagesFile: "compiler:Languages\French.isl"
 Name: "desktopicon"; Description: "Créer un raccourci sur le Bureau"; GroupDescription: "Raccourcis :"
 
 [Files]
+Source: "..\LICENSE"; DestDir: "{app}"; DestName: "LICENSE.txt"
+Source: "..\THIRD-PARTY-NOTICES.md"; DestDir: "{app}"; DestName: "THIRD-PARTY-NOTICES.txt"
 Source: "app\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs createallsubdirs
 
 [Icons]

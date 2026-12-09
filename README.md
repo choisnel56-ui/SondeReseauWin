@@ -44,7 +44,7 @@ Choisissez la carte réseau dans la liste en haut. Le bouton **Arrêter** suspen
 Prérequis : le [SDK .NET 10](https://dotnet.microsoft.com/download).
 
 ```powershell
-dotnet publish -c Release -r win-x64 --self-contained -o installer\app
+dotnet publish -c Release -r win-x64 --self-contained -o installer\app -p:DebugType=none -p:DebugSymbols=false
 ```
 
 L'installateur se construit ensuite avec [Inno Setup](https://jrsoftware.org/isinfo.php) à partir de `installer/SondeReseau.iss`.

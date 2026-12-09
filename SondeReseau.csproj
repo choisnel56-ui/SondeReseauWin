@@ -10,7 +10,7 @@
     <RootNamespace>SondeReseau</RootNamespace>
     <AssemblyTitle>Sonde Réseau</AssemblyTitle>
     <Product>Sonde Réseau</Product>
-    <Version>1.0.0</Version>
+    <Version>1.0.1</Version>
     <ApplicationIcon>app.ico</ApplicationIcon>
     <!-- Thème Fluent sombre de WPF -->
     <NoWarn>$(NoWarn);WPF0001</NoWarn>
