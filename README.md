@@ -2,7 +2,9 @@
 
 Application Windows qui montre en direct quel programme du PC échange des données avec quel site, et combien.
 
-> Capture à ajouter, avec des données d'exemple.
+![Sonde Réseau](docs/screenshots/sondereseau.png)
+
+*L'adresse IP de la carte et les hôtes contactés sont masqués sur la capture.*
 
 Une version Python, avec interface web et décodage paquet par paquet, existe aussi : [SondeReseau](https://github.com/choisnel56-ui/SondeReseau).
 
