@@ -35,6 +35,14 @@ Le contenu des échanges n'est ni déchiffré ni enregistré : seuls les en-têt
 
 L'installateur n'est pas signé numériquement, donc Windows SmartScreen peut afficher un avertissement.
 
+Si Npcap n'est pas installé, l'installateur le signale avant de continuer :
+
+![Npcap absent](docs/screenshots/installation/npcap-absent.png)
+
+Une fois Npcap installé, la capture démarre et liste les connexions de chaque application :
+
+![Capture en cours](docs/screenshots/trafic.png)
+
 ## Utilisation
 
 Choisissez la carte réseau dans la liste en haut. Le bouton **Arrêter** suspend la capture, et **Remettre à zéro** efface les compteurs.
